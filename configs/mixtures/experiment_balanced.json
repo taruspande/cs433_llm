@@ -1,0 +1,8 @@
+{
+  "comment": "Web heavy. Equal parts math and code.",
+  "sources": {
+    "fineweb": 0.5,
+    "finemath": 0.25,
+    "codeparrot": 0.25
+  }
+}

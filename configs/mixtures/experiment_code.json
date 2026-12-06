@@ -1,0 +1,8 @@
+{
+  "comment": "Code heavy.",
+  "sources": {
+    "fineweb": 0.25,
+    "finemath": 0.25,
+    "codeparrot": 0.5
+  }
+}

@@ -45,7 +45,7 @@ if [ -z "$SKIP_PRETRAIN" ]; then
 python -m scripts.prepare_data --config configs/data/experiment_data.json
 
 # Tokenizer: the fixed one (BPE, 32K vocab, ~2B characters of fineweb), the same for every team (CPU, free)
-python -m scripts.tok_train
+[ -f "$NANOCHAT_BASE_DIR/tokenizer/tokenizer.pkl" ] || python -m scripts.tok_train
 
 # -----------------------------------------------------------------------------
 # Pretraining: d12 (110M scaling params), context 1024, nanochat's compute-optimal 12 tokens/param
@@ -74,4 +74,4 @@ $LAUNCH scripts.chat_sft $SEP \
 $LAUNCH scripts.evaluate $SEP --model sft:$SFT_TAG --output results/${SFT_TAG}.json
 
 # Package it like a submission (then fill in submission/data_card.json)
-python -m scripts.make_submission --model sft:$SFT_TAG --runner runs/baseline.sh --out submission_baseline
+python -m scripts.make_submission --model sft:$SFT_TAG --runner runs/experiment_data.sh --out submission_$TAG

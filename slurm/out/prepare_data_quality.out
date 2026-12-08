@@ -1,0 +1,83 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+[fineweb] already built (fingerprint 3ffcc40e161c), skipping
+=== pretrain source 'fineweb_dedup': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.common:near_dedup'}
+[fineweb_dedup] already built (fingerprint 0a458f1f4e5e), skipping
+=== pretrain source 'fineweb_document_quality': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:document_quality'}
+[fineweb_document_quality] already built (fingerprint 6f6ce64c6bc3), skipping
+=== pretrain source 'fineweb_source_quality': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:source_quality'}
+[fineweb_source_quality] already built (fingerprint 5d4b056690cd), skipping
+=== pretrain source 'fineweb_quality': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:quality'}
+[fineweb_quality] already built (fingerprint 2de0f427dc14), skipping
+=== pretrain source 'finemath': {'registry': 'finemath', 'num_shards': 5}
+[finemath] already built (fingerprint 2cd302154afc), skipping
+=== pretrain source 'finemath_clean': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:is_clean'}
+[finemath_clean] part 1/5: 82,428 unique documents, 0 contaminated
+[finemath_clean] part 2/5: 82,626 unique documents, 1 contaminated
+[finemath_clean] part 3/5: 82,570 unique documents, 1 contaminated
+[finemath_clean] part 4/5: 82,545 unique documents, 0 contaminated
+[finemath_clean] part 5/5: 82,642 unique documents, 0 contaminated
+[finemath_clean] built: {'raw': 523400, 'empty': 0, 'filtered': 110589, 'duplicates': 0, 'contaminated': 2, 'train': 410809, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath_clean (fingerprint f85e74ab24f4)
+=== pretrain source 'finemath_relevant': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:is_relevant'}
+[finemath_relevant] part 1/5: 71,381 unique documents, 0 contaminated
+[finemath_relevant] part 2/5: 71,480 unique documents, 1 contaminated
+[finemath_relevant] part 3/5: 71,558 unique documents, 1 contaminated
+[finemath_relevant] part 4/5: 71,595 unique documents, 0 contaminated
+[finemath_relevant] part 5/5: 71,705 unique documents, 0 contaminated
+[finemath_relevant] built: {'raw': 523400, 'empty': 0, 'filtered': 165681, 'duplicates': 0, 'contaminated': 2, 'train': 355717, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath_relevant (fingerprint a910c5db0821)
+=== pretrain source 'finemath_quality': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:quality'}
+[finemath_quality] part 1/5: 56,609 unique documents, 0 contaminated
+[finemath_quality] part 2/5: 56,703 unique documents, 1 contaminated
+[finemath_quality] part 3/5: 56,929 unique documents, 1 contaminated
+[finemath_quality] part 4/5: 56,856 unique documents, 0 contaminated
+[finemath_quality] part 5/5: 56,992 unique documents, 0 contaminated
+[finemath_quality] built: {'raw': 523400, 'empty': 0, 'filtered': 239311, 'duplicates': 0, 'contaminated': 2, 'train': 282087, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath_quality (fingerprint 9d716451b835)
+=== pretrain source 'codeparrot': {'registry': 'codeparrot', 'num_shards': 5}
+[codeparrot] already built (fingerprint 94a3c11f40d0), skipping
+=== pretrain source 'codeparrot_clean': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:is_clean'}
+[codeparrot_clean] part 1/5: 46,921 unique documents, 0 contaminated
+[codeparrot_clean] part 2/5: 45,335 unique documents, 0 contaminated
+[codeparrot_clean] part 3/5: 44,004 unique documents, 0 contaminated
+[codeparrot_clean] part 4/5: 45,403 unique documents, 0 contaminated
+[codeparrot_clean] part 5/5: 43,629 unique documents, 0 contaminated
+[codeparrot_clean] built: {'raw': 241831, 'empty': 0, 'filtered': 14649, 'duplicates': 1890, 'contaminated': 0, 'train': 223292, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_clean (fingerprint 497af7035017)
+=== pretrain source 'codeparrot_relevant': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:is_relevant'}
+[codeparrot_relevant] part 1/5: 45,595 unique documents, 0 contaminated
+[codeparrot_relevant] part 2/5: 44,370 unique documents, 0 contaminated
+[codeparrot_relevant] part 3/5: 43,172 unique documents, 0 contaminated
+[codeparrot_relevant] part 4/5: 44,689 unique documents, 0 contaminated
+[codeparrot_relevant] part 5/5: 42,957 unique documents, 0 contaminated
+[codeparrot_relevant] built: {'raw': 241831, 'empty': 0, 'filtered': 19234, 'duplicates': 1814, 'contaminated': 0, 'train': 218783, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_relevant (fingerprint 4487c1699b67)
+=== pretrain source 'codeparrot_quality': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:quality'}
+[codeparrot_quality] part 1/5: 42,986 unique documents, 0 contaminated
+[codeparrot_quality] part 2/5: 41,820 unique documents, 0 contaminated
+[codeparrot_quality] part 3/5: 40,560 unique documents, 0 contaminated
+[codeparrot_quality] part 4/5: 41,958 unique documents, 0 contaminated
+[codeparrot_quality] part 5/5: 40,268 unique documents, 0 contaminated
+[codeparrot_quality] built: {'raw': 241831, 'empty': 0, 'filtered': 32494, 'duplicates': 1745, 'contaminated': 0, 'train': 205592, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_quality (fingerprint 192fb622223d)
+=== sft source 'gsm8k': {'registry': 'gsm8k'}
+[gsm8k] already built (fingerprint 041b5f20507a), skipping
+=== sft source 'mbpp': {'registry': 'mbpp'}
+[mbpp] already built (fingerprint b141a30b4cec), skipping
+=== sft source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 21000}
+[tinygsm] already built (fingerprint 43de51a8a38a), skipping
+=== sft source 'smoltalk': {'registry': 'smoltalk', 'max_docs': 46000}
+[smoltalk] already built (fingerprint 68317451f44f), skipping
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c
+  pretrain      fineweb_dedup: train 4,175,972 | val 2,000 | duplicates 0 | contaminated 0 | fingerprint 0a458f1f4e5e
+  pretrain fineweb_document_quality: train 3,549,673 | val 2,000 | duplicates 3,412 | contaminated 0 | fingerprint 6f6ce64c6bc3
+  pretrain fineweb_source_quality: train 114,652 | val 2,000 | duplicates 126 | contaminated 0 | fingerprint 5d4b056690cd
+  pretrain    fineweb_quality: train 96,221 | val 2,000 | duplicates 94 | contaminated 0 | fingerprint 2de0f427dc14
+  pretrain           finemath: train 521,398 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint 2cd302154afc
+  pretrain     finemath_clean: train 410,809 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint f85e74ab24f4
+  pretrain  finemath_relevant: train 355,717 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint a910c5db0821
+  pretrain   finemath_quality: train 282,087 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint 9d716451b835
+  pretrain         codeparrot: train 237,860 | val 2,000 | duplicates 1,971 | contaminated 0 | fingerprint 94a3c11f40d0
+  pretrain   codeparrot_clean: train 223,292 | val 2,000 | duplicates 1,890 | contaminated 0 | fingerprint 497af7035017
+  pretrain codeparrot_relevant: train 218,783 | val 2,000 | duplicates 1,814 | contaminated 0 | fingerprint 4487c1699b67
+  pretrain codeparrot_quality: train 205,592 | val 2,000 | duplicates 1,745 | contaminated 0 | fingerprint 192fb622223d
+       sft              gsm8k: train 7,100 | val 373 | duplicates 0 | contaminated 0 | fingerprint 041b5f20507a
+       sft               mbpp: train 446 | val 23 | duplicates 0 | contaminated 5 | fingerprint b141a30b4cec
+       sft            tinygsm: train 21,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint 43de51a8a38a
+       sft           smoltalk: train 46,000 | val 500 | duplicates 129 | contaminated 5 | fingerprint 68317451f44f

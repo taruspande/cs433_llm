@@ -1,0 +1,9 @@
+{
+  "comment": "Web heavy. Equal parts math and code. Replaced fineweb with the document quality filtered version and added source quality filtered fineweb.",
+  "sources": {
+    "fineweb_document_quality": 0.35,
+    "fineweb_source_quality": 0.15,
+    "finemath": 0.25,
+    "codeparrot": 0.25
+  }
+}

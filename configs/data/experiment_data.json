@@ -2,8 +2,20 @@
   "comment": "Pretrain config (added equal parts math and code). Baseline SFT config.",
   "pretrain": {
     "fineweb": {"registry": "fineweb", "num_shards": 4},
+    "fineweb_dedup": {"registry": "fineweb", "num_shards": 4, "filter": "filters.common:near_dedup"},
+    "fineweb_document_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:document_quality"},
+    "fineweb_source_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:source_quality"},
+    "fineweb_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:quality"},
+    
     "finemath": {"registry": "finemath", "num_shards": 5},
-    "codeparrot": {"registry": "codeparrot", "num_shards": 5}
+    "finemath_clean": {"registry": "finemath", "num_shards": 5, "filter": "filters.finemath:is_clean"},
+    "finemath_relevant": {"registry": "finemath", "num_shards": 5, "filter": "filters.finemath:is_relevant"},
+    "finemath_quality": {"registry": "finemath", "num_shards": 5, "filter": "filters.finemath:quality"},
+
+    "codeparrot": {"registry": "codeparrot", "num_shards": 5},
+    "codeparrot_clean": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_clean"},
+    "codeparrot_relevant": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_relevant"},
+    "codeparrot_quality": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:quality"}
   },
   "sft": {
     "gsm8k": {"registry": "gsm8k"},

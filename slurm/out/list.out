@@ -1,0 +1,13 @@
+The dataset catalog (the only allowed training data). [built] = a source of that name exists in your base dir.
+  pretrain            fineweb [built] HuggingFaceFW/fineweb: FineWeb, 10BT sample: general web text (lightly filtered Common Crawl, not deduplicated across dumps; 15 files of ~0.7B tokens). Filter fields: text, url, language_score, token_count
+  pretrain           finemath [built] HuggingFaceTB/finemath: FineMath-4+: educational math web pages (~10B tokens, 64 files). Filter fields: text
+  pretrain         codeparrot [built] codeparrot/codeparrot-clean: CodeParrot-clean: deduplicated Python files from GitHub (partial parquet export, 10 files). Filter fields: content
+  sft                   gsm8k [built]: GSM8K train (7.5K problems, calculator tool calls, answer after ####)
+  sft                    mbpp [built]: MBPP train/prompt/validation splits (474 problems, never the test split)
+  sft                 tinygsm [built]: TinyGSM, first shard (~700K problems with Python solutions, python_math format; LLM-generated)
+  sft              metamathqa [    -]: MetaMathQA, GSM8K-derived subset (~240K; LLM-generated)
+  sft               magicoder [    -]: Magicoder OSS-Instruct, Python subset (~38K problems with solutions; LLM-generated)
+  sft                smoltalk [built]: smol-smoltalk general chat (460K conversations; LLM-generated)
+  rl                    gsm8k [    -]: fixed RL problems from the post-training dataset 'gsm8k' {'registry': 'gsm8k'} (--rl)
+  rl                  tinygsm [    -]: fixed RL problems from the post-training dataset 'tinygsm' {'registry': 'tinygsm', 'max_docs': 50000} (--rl)
+  rl                     mbpp [    -]: fixed RL problems from the post-training dataset 'mbpp' {'registry': 'mbpp'} (--rl)

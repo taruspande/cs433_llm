@@ -1,0 +1,12 @@
+#!/bin/bash
+#SBATCH --account=cs-433
+#SBATCH --partition=l40s --qos=academic
+#SBATCH --gres=gpu:1 --cpus-per-task=2 --mem=8G
+#SBATCH --time=00:10:00
+#SBATCH -J list
+#SBATCH --output=slurm/out/list.out
+
+cd $SLURM_SUBMIT_DIR
+export NANOCHAT_BASE_DIR=/scratch/$USER/cs433_llm/nanochat_data
+source .venv/bin/activate
+python -m scripts.prepare_data --list

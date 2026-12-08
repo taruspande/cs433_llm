@@ -1,0 +1,8 @@
+{
+  "comment": "Code heavy. Replaced codeparrot with the quality filtered version.",
+  "sources": {
+    "fineweb": 0.25,
+    "finemath": 0.25,
+    "codeparrot_quality": 0.5
+  }
+}

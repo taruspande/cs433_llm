@@ -1,0 +1,8 @@
+{
+  "comment": "Math heavy. Replaced finemath with the quality filtered version.",
+  "sources": {
+    "fineweb": 0.25,
+    "finemath_quality": 0.5,
+    "codeparrot": 0.25
+  }
+}

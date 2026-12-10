@@ -52,6 +52,4 @@ def source_quality(_document, record):
     return (any(host.endswith(d) or f".{d}" in host for d in DOMAINS)
             or any(k in host for k in DOMAIN_KEYWORDS))
 
-def quality(document, record):
-    return document_quality(document, record) and source_quality(document, record)
     

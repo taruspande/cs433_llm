@@ -1,0 +1,10 @@
+=== pretrain source 'codeparrot_dedup_clean': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:dedup_clean'}
+[codeparrot_dedup_clean] part 1/5: 32,605 unique documents, 0 contaminated
+[codeparrot_dedup_clean] part 2/5: 28,919 unique documents, 0 contaminated
+[codeparrot_dedup_clean] part 3/5: 27,222 unique documents, 0 contaminated
+[codeparrot_dedup_clean] part 4/5: 27,411 unique documents, 0 contaminated
+[codeparrot_dedup_clean] part 5/5: 25,986 unique documents, 0 contaminated
+[codeparrot_dedup_clean] built: {'raw': 241831, 'empty': 0, 'filtered': 99688, 'duplicates': 0, 'contaminated': 0, 'train': 140143, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_dedup_clean (fingerprint a7a2d812da10)
+
+Summary:
+  pretrain codeparrot_dedup_clean: train 140,143 | val 2,000 | duplicates 0 | contaminated 0 | fingerprint a7a2d812da10

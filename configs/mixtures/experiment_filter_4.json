@@ -1,0 +1,9 @@
+{
+  "comment": "Combined fineweb clean + finemath relevant + codeparrot clean filtering. Modified finemath and finemath_relevant proportions.",
+  "sources": {
+    "fineweb_clean": 0.5,
+    "finemath": 0.15,
+    "finemath_relevant": 0.10,
+    "codeparrot_clean": 0.25
+  }
+}

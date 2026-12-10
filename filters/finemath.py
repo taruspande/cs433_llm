@@ -31,6 +31,3 @@ def is_relevant(document, _record):
     score += bool(ANSWER.search(document))                                  # bonus for an explicit final numeric answer
     score += len(WORDY.findall(document)) >= 3                              # bonus for everyday word-problem language
     return score >= 1                                                       # keep documents with at least one of the three signals
-
-def quality(document, record):
-    return is_clean(document, record) and is_relevant(document, record)

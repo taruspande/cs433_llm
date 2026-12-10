@@ -1,0 +1,15 @@
+codeparrot_dedup: 188,410 docs, train_chars=1734504381
+codeparrot_clean: 174,672 docs, train_chars=703101022
+in both:          141,808
+  share of codeparrot_dedup: 75.3%
+  share of codeparrot_clean: 81.2%
+only in codeparrot_dedup: 46,602
+only in codeparrot_clean: 32,864
+Jaccard:          0.641
+
+codeparrot: 239,860 docs, train_chars=2461177704
+  kept by both                       141,808  (59.1%)
+  kept by codeparrot_dedup only       46,602  (19.4%)
+  kept by codeparrot_clean only       32,864  (13.7%)
+  removed by both                     18,586  (7.7%)
+  expected 'kept by both' if independent: 137,205 (57.2%)

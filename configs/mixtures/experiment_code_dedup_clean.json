@@ -1,0 +1,8 @@
+{
+  "comment": "Replaced codeparrot with the deduplicated+clean filtered version.",
+  "sources": {
+    "fineweb": 0.5,
+    "finemath": 0.25,
+    "codeparrot_dedup_clean": 0.25
+  }
+}

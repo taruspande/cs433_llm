@@ -5,17 +5,18 @@
     "fineweb_dedup": {"registry": "fineweb", "num_shards": 4, "filter": "filters.common:near_dedup"},
     "fineweb_clean": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:document_quality"},
     "fineweb_relevant": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:source_quality"},
-    "fineweb_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:quality"},
     
     "finemath": {"registry": "finemath", "num_shards": 5},
+    "finemath_dedup": {"registry": "finemath", "num_shards": 5, "filter": "filters.common:near_dedup"},
     "finemath_clean": {"registry": "finemath", "num_shards": 5, "filter": "filters.finemath:is_clean"},
     "finemath_relevant": {"registry": "finemath", "num_shards": 5, "filter": "filters.finemath:is_relevant"},
-    "finemath_quality": {"registry": "finemath", "num_shards": 5, "filter": "filters.finemath:quality"},
-
+    
     "codeparrot": {"registry": "codeparrot", "num_shards": 5},
+    "codeparrot_dedup": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.common:near_dedup"},
     "codeparrot_clean": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_clean"},
-    "codeparrot_relevant": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_relevant"},
-    "codeparrot_quality": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:quality"}
+    "codeparrot_dedup_clean": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:dedup_clean"},
+    "codeparrot_relevant": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_relevant"}
+    
   },
   "sft": {
     "gsm8k": {"registry": "gsm8k"},

@@ -1,0 +1,34 @@
+=== pretrain source 'codeparrot': {'registry': 'codeparrot', 'num_shards': 5}
+[codeparrot] part 1/5: 49,796 unique documents, 0 contaminated
+[codeparrot] part 2/5: 48,161 unique documents, 0 contaminated
+[codeparrot] part 3/5: 46,899 unique documents, 0 contaminated
+[codeparrot] part 4/5: 48,409 unique documents, 0 contaminated
+[codeparrot] part 5/5: 46,595 unique documents, 0 contaminated
+[codeparrot] built: {'raw': 241831, 'empty': 0, 'filtered': 0, 'duplicates': 1971, 'contaminated': 0, 'train': 237860, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot (fingerprint 94a3c11f40d0)
+=== pretrain source 'codeparrot_clean': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:is_clean'}
+[codeparrot_clean] part 1/5: 36,476 unique documents, 0 contaminated
+[codeparrot_clean] part 2/5: 35,142 unique documents, 0 contaminated
+[codeparrot_clean] part 3/5: 34,041 unique documents, 0 contaminated
+[codeparrot_clean] part 4/5: 35,139 unique documents, 0 contaminated
+[codeparrot_clean] part 5/5: 33,874 unique documents, 0 contaminated
+[codeparrot_clean] built: {'raw': 241831, 'empty': 0, 'filtered': 65719, 'duplicates': 1440, 'contaminated': 0, 'train': 172672, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_clean (fingerprint 8895737b1a68)
+=== pretrain source 'codeparrot_relevant': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:is_relevant'}
+[codeparrot_relevant] part 1/5: 17,957 unique documents, 0 contaminated
+[codeparrot_relevant] part 2/5: 17,240 unique documents, 0 contaminated
+[codeparrot_relevant] part 3/5: 17,279 unique documents, 0 contaminated
+[codeparrot_relevant] part 4/5: 17,550 unique documents, 0 contaminated
+[codeparrot_relevant] part 5/5: 17,362 unique documents, 0 contaminated
+[codeparrot_relevant] built: {'raw': 241831, 'empty': 0, 'filtered': 153680, 'duplicates': 763, 'contaminated': 0, 'train': 85593, 'val': 1795} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_relevant (fingerprint 70b653660eb9)
+=== pretrain source 'codeparrot_quality': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:quality'}
+[codeparrot_quality] part 1/5: 12,620 unique documents, 0 contaminated
+[codeparrot_quality] part 2/5: 12,188 unique documents, 0 contaminated
+[codeparrot_quality] part 3/5: 12,154 unique documents, 0 contaminated
+[codeparrot_quality] part 4/5: 12,361 unique documents, 0 contaminated
+[codeparrot_quality] part 5/5: 12,338 unique documents, 0 contaminated
+[codeparrot_quality] built: {'raw': 241831, 'empty': 0, 'filtered': 179649, 'duplicates': 521, 'contaminated': 0, 'train': 60399, 'val': 1262} -> /scratch/malbert/cs433_llm/nanochat_data/data/codeparrot_quality (fingerprint 2997a0ba0a85)
+
+Summary:
+  pretrain         codeparrot: train 237,860 | val 2,000 | duplicates 1,971 | contaminated 0 | fingerprint 94a3c11f40d0
+  pretrain   codeparrot_clean: train 172,672 | val 2,000 | duplicates 1,440 | contaminated 0 | fingerprint 8895737b1a68
+  pretrain codeparrot_relevant: train 85,593 | val 1,795 | duplicates 763 | contaminated 0 | fingerprint 70b653660eb9
+  pretrain codeparrot_quality: train 60,399 | val 1,262 | duplicates 521 | contaminated 0 | fingerprint 2997a0ba0a85

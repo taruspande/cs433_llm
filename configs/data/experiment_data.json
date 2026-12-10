@@ -3,8 +3,8 @@
   "pretrain": {
     "fineweb": {"registry": "fineweb", "num_shards": 4},
     "fineweb_dedup": {"registry": "fineweb", "num_shards": 4, "filter": "filters.common:near_dedup"},
-    "fineweb_document_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:document_quality"},
-    "fineweb_source_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:source_quality"},
+    "fineweb_clean": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:document_quality"},
+    "fineweb_relevant": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:source_quality"},
     "fineweb_quality": {"registry": "fineweb", "num_shards": 4, "filter": "filters.fineweb:quality"},
     
     "finemath": {"registry": "finemath", "num_shards": 5},

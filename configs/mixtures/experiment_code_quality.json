@@ -1,8 +1,9 @@
 {
-  "comment": "Code heavy. Replaced codeparrot with the quality filtered version.",
+  "comment": "Split codeparrot between clean filtered codeparrot version and relevant filtered codeparrot.",
   "sources": {
-    "fineweb": 0.25,
+    "fineweb": 0.5,
     "finemath": 0.25,
-    "codeparrot_quality": 0.5
+    "codeparrot_clean": 0.125,
+    "codeparrot_relevant": 0.125
   }
 }

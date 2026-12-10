@@ -38,14 +38,15 @@ if [ "$NPROC" -gt 1 ]; then LAUNCH="torchrun --standalone --nproc_per_node=$NPRO
 
 if [ -z "$SKIP_PRETRAIN" ]; then
 # -----------------------------------------------------------------------------
+### COMMENTED THESE OUT FOR TESTING, RUNNING THESE 2 STEPS SEPEARATELY ###
 # Data, built with the standard pipeline (dedup + decontamination + manifests), see configs/data/baseline.json:
 # pretraining: FineWeb web text. d12 at a 12:1 data:param ratio trains on ~1.3B tokens; the packing crops ~35% of
 # tokens, so we need ~2B tokens of documents ~ 4 shards (~0.7B tokens and ~2GB each).
 # SFT: GSM8K-train, MBPP (non-test splits), 21K TinyGSM problems, 46K SmolTalk conversations.
-python -m scripts.prepare_data --config configs/data/experiment_data.json
+# python -m scripts.prepare_data --config configs/data/experiment_data.json
 
 # Tokenizer: the fixed one (BPE, 32K vocab, ~2B characters of fineweb), the same for every team (CPU, free)
-[ -f "$NANOCHAT_BASE_DIR/tokenizer/tokenizer.pkl" ] || python -m scripts.tok_train
+# [ -f "$NANOCHAT_BASE_DIR/tokenizer/tokenizer.pkl" ] || python -m scripts.tok_train
 
 # -----------------------------------------------------------------------------
 # Pretraining: d12 (110M scaling params), context 1024, nanochat's compute-optimal 12 tokens/param

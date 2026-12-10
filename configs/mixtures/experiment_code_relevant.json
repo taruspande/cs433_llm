@@ -1,0 +1,9 @@
+{
+  "comment": "Split codeparrot between codeparrpt and relevant filtered codeparrot.",
+  "sources": {
+    "fineweb": 0.5,
+    "finemath": 0.25,
+    "codeparrot": 0.125,
+    "codeparrot_relevant": 0.125
+  }
+}

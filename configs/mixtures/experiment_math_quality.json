@@ -1,8 +1,9 @@
 {
-  "comment": "Math heavy. Replaced finemath with the quality filtered version.",
+  "comment": "Split finemath between clean filtered finemath version and relevant filtered finemath.",
   "sources": {
-    "fineweb": 0.25,
-    "finemath_quality": 0.5,
+    "fineweb": 0.5,
+    "finemath_clean": 0.2,
+    "finemath_relevant": 0.05,
     "codeparrot": 0.25
   }
 }

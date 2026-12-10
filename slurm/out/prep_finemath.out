@@ -1,0 +1,39 @@
+=== pretrain source 'finemath': {'registry': 'finemath', 'num_shards': 5}
+Downloaded 00004.parquet
+Downloaded 00000.parquet
+Downloaded 00002.parquet
+Downloaded 00003.parquet
+Downloaded 00001.parquet
+[finemath] part 1/5: 104,680 unique documents, 0 contaminated
+[finemath] part 2/5: 104,680 unique documents, 1 contaminated
+[finemath] part 3/5: 104,680 unique documents, 1 contaminated
+[finemath] part 4/5: 104,680 unique documents, 0 contaminated
+[finemath] part 5/5: 104,680 unique documents, 0 contaminated
+[finemath] built: {'raw': 523400, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 2, 'train': 521398, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath (fingerprint 2cd302154afc)
+=== pretrain source 'finemath_clean': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:is_clean'}
+[finemath_clean] part 1/5: 54,962 unique documents, 0 contaminated
+[finemath_clean] part 2/5: 55,255 unique documents, 1 contaminated
+[finemath_clean] part 3/5: 55,300 unique documents, 1 contaminated
+[finemath_clean] part 4/5: 55,056 unique documents, 0 contaminated
+[finemath_clean] part 5/5: 55,110 unique documents, 0 contaminated
+[finemath_clean] built: {'raw': 523400, 'empty': 0, 'filtered': 247717, 'duplicates': 0, 'contaminated': 2, 'train': 273681, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath_clean (fingerprint fb3c7e99126a)
+=== pretrain source 'finemath_relevant': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:is_relevant'}
+[finemath_relevant] part 1/5: 9,106 unique documents, 0 contaminated
+[finemath_relevant] part 2/5: 8,763 unique documents, 0 contaminated
+[finemath_relevant] part 3/5: 8,834 unique documents, 0 contaminated
+[finemath_relevant] part 4/5: 8,882 unique documents, 0 contaminated
+[finemath_relevant] part 5/5: 8,709 unique documents, 0 contaminated
+[finemath_relevant] built: {'raw': 523400, 'empty': 0, 'filtered': 479106, 'duplicates': 0, 'contaminated': 0, 'train': 43384, 'val': 910} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath_relevant (fingerprint dd477288e515)
+=== pretrain source 'finemath_quality': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:quality'}
+[finemath_quality] part 1/5: 4,061 unique documents, 0 contaminated
+[finemath_quality] part 2/5: 3,898 unique documents, 0 contaminated
+[finemath_quality] part 3/5: 3,992 unique documents, 0 contaminated
+[finemath_quality] part 4/5: 4,067 unique documents, 0 contaminated
+[finemath_quality] part 5/5: 3,940 unique documents, 0 contaminated
+[finemath_quality] built: {'raw': 523400, 'empty': 0, 'filtered': 503442, 'duplicates': 0, 'contaminated': 0, 'train': 19552, 'val': 406} -> /scratch/malbert/cs433_llm/nanochat_data/data/finemath_quality (fingerprint c632a04482ae)
+
+Summary:
+  pretrain           finemath: train 521,398 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint 2cd302154afc
+  pretrain     finemath_clean: train 273,681 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint fb3c7e99126a
+  pretrain  finemath_relevant: train 43,384 | val 910 | duplicates 0 | contaminated 0 | fingerprint dd477288e515
+  pretrain   finemath_quality: train 19,552 | val 406 | duplicates 0 | contaminated 0 | fingerprint c632a04482ae

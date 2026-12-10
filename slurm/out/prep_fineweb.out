@@ -1,0 +1,37 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+[fineweb] part 1/4: 1,048,417 unique documents, 0 contaminated
+[fineweb] part 2/4: 1,045,932 unique documents, 0 contaminated
+[fineweb] part 3/4: 1,045,326 unique documents, 0 contaminated
+[fineweb] part 4/4: 1,044,685 unique documents, 0 contaminated
+[fineweb] built: {'raw': 4188430, 'empty': 0, 'filtered': 0, 'duplicates': 4070, 'contaminated': 0, 'train': 4182360, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/fineweb (fingerprint 3ffcc40e161c)
+=== pretrain source 'fineweb_dedup': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.common:near_dedup'}
+[fineweb_dedup] part 1/4: 1,047,841 unique documents, 0 contaminated
+[fineweb_dedup] part 2/4: 1,044,519 unique documents, 0 contaminated
+[fineweb_dedup] part 3/4: 1,043,412 unique documents, 0 contaminated
+[fineweb_dedup] part 4/4: 1,042,200 unique documents, 0 contaminated
+[fineweb_dedup] built: {'raw': 4188430, 'empty': 0, 'filtered': 10458, 'duplicates': 0, 'contaminated': 0, 'train': 4175972, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/fineweb_dedup (fingerprint 0a458f1f4e5e)
+=== pretrain source 'fineweb_clean': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:document_quality'}
+[fineweb_clean] part 1/4: 888,802 unique documents, 0 contaminated
+[fineweb_clean] part 2/4: 888,648 unique documents, 0 contaminated
+[fineweb_clean] part 3/4: 887,857 unique documents, 0 contaminated
+[fineweb_clean] part 4/4: 886,366 unique documents, 0 contaminated
+[fineweb_clean] built: {'raw': 4188430, 'empty': 0, 'filtered': 633345, 'duplicates': 3412, 'contaminated': 0, 'train': 3549673, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/fineweb_document_quality (fingerprint 6f6ce64c6bc3)
+=== pretrain source 'fineweb_relevant': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:source_quality'}
+[fineweb_relevant] part 1/4: 29,318 unique documents, 0 contaminated
+[fineweb_relevant] part 2/4: 29,584 unique documents, 0 contaminated
+[fineweb_relevant] part 3/4: 29,078 unique documents, 0 contaminated
+[fineweb_relevant] part 4/4: 28,672 unique documents, 0 contaminated
+[fineweb_relevant] built: {'raw': 4188430, 'empty': 0, 'filtered': 4071652, 'duplicates': 126, 'contaminated': 0, 'train': 114652, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/fineweb_source_quality (fingerprint 5d4b056690cd)
+=== pretrain source 'fineweb_quality': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:quality'}
+[fineweb_quality] part 1/4: 24,640 unique documents, 0 contaminated
+[fineweb_quality] part 2/4: 24,913 unique documents, 0 contaminated
+[fineweb_quality] part 3/4: 24,561 unique documents, 0 contaminated
+[fineweb_quality] part 4/4: 24,107 unique documents, 0 contaminated
+[fineweb_quality] built: {'raw': 4188430, 'empty': 0, 'filtered': 4090115, 'duplicates': 94, 'contaminated': 0, 'train': 96221, 'val': 2000} -> /scratch/malbert/cs433_llm/nanochat_data/data/fineweb_quality (fingerprint 2de0f427dc14)
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c
+  pretrain      fineweb_dedup: train 4,175,972 | val 2,000 | duplicates 0 | contaminated 0 | fingerprint 0a458f1f4e5e
+  pretrain      fineweb_clean: train 3,549,673 | val 2,000 | duplicates 3,412 | contaminated 0 | fingerprint 6f6ce64c6bc3
+  pretrain   fineweb_relevant: train 114,652 | val 2,000 | duplicates 126 | contaminated 0 | fingerprint 5d4b056690cd
+  pretrain    fineweb_quality: train 96,221 | val 2,000 | duplicates 94 | contaminated 0 | fingerprint 2de0f427dc14

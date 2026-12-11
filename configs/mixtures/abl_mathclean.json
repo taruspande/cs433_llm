@@ -1,0 +1,8 @@
+{
+  "comment": "Ablation H3: only change vs abl_webclean = finemath -> finemath_clean.",
+  "sources": {
+    "fineweb_clean": 0.5,
+    "finemath_clean": 0.25,
+    "codeparrot": 0.25
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "comment": "Ablation H2: only change vs abl_webclean = math share 25% -> 40% (taken from web).",
+  "sources": {
+    "fineweb_clean": 0.35,
+    "finemath": 0.4,
+    "codeparrot": 0.25
+  }
+}

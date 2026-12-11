@@ -1,0 +1,8 @@
+{
+  "comment": "Ablation H1: only change vs control = fineweb -> fineweb_clean.",
+  "sources": {
+    "fineweb_clean": 0.5,
+    "finemath": 0.25,
+    "codeparrot": 0.25
+  }
+}

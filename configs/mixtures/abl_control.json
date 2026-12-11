@@ -1,0 +1,8 @@
+{
+  "comment": "Ablation control: raw fineweb 0.5, finemath 0.25, codeparrot 0.25.",
+  "sources": {
+    "fineweb": 0.5,
+    "finemath": 0.25,
+    "codeparrot": 0.25
+  }
+}

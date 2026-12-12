@@ -18,7 +18,8 @@
     "codeparrot_relevant": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_relevant"},
 
     "finemath_relevant_20": {"registry": "finemath", "num_shards": 20, "filter": "filters.finemath:is_relevant"},
-    "codeparrot_relevant_10": {"registry": "codeparrot", "num_shards": 10, "filter": "filters.codeparrot:is_relevant"}
+    "codeparrot_relevant_10": {"registry": "codeparrot", "num_shards": 10, "filter": "filters.codeparrot:is_relevant"},
+    "finemath_relevant_64": {"registry": "finemath", "num_shards": 64, "filter": "filters.finemath:is_relevant"}
     
   },
   "sft": {

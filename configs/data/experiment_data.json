@@ -15,7 +15,10 @@
     "codeparrot_dedup": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.common:near_dedup"},
     "codeparrot_clean": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_clean"},
     "codeparrot_dedup_clean": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:dedup_clean"},
-    "codeparrot_relevant": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_relevant"}
+    "codeparrot_relevant": {"registry": "codeparrot", "num_shards": 5, "filter": "filters.codeparrot:is_relevant"},
+
+    "finemath_relevant_20": {"registry": "finemath", "num_shards": 20, "filter": "filters.finemath:is_relevant"},
+    "codeparrot_relevant_10": {"registry": "codeparrot", "num_shards": 10, "filter": "filters.codeparrot:is_relevant"}
     
   },
   "sft": {

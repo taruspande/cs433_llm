@@ -8,6 +8,6 @@ submission*/
 .DS_Store
 .pytest_cache/
 .idea/
-.DS_Store
 nanochat_data/
 tracker.md
+M2S1_ML/

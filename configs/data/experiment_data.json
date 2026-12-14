@@ -26,6 +26,9 @@
     "gsm8k": {"registry": "gsm8k"},
     "mbpp": {"registry": "mbpp"},
     "tinygsm": {"registry": "tinygsm", "max_docs": 21000},
-    "smoltalk": {"registry": "smoltalk", "max_docs": 46000}
+    "smoltalk": {"registry": "smoltalk", "max_docs": 46000},
+    "tinygsm_100k": {"registry": "tinygsm", "max_docs": 100000},
+    "metamathqa_100k": {"registry": "metamathqa", "max_docs": 100000},
+    "magicoder": {"registry": "magicoder"}
   }
 }

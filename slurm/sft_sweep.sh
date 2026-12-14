@@ -9,7 +9,7 @@ BS=$(python3 -c "import json;print(json.load(open('$CFG'))['device_batch_size'])
 mkdir -p slurm/out
 python3 -c "
 import json
-for e in json.load(open('$CFG'))['experiments']: print(e['name'] + '|' + e['mixture'])" | while IFS='|' read -r name mix; do
-  cmd=(sbatch -J "${name}_${BASE}" slurm/sft_one.run "$BASE" "$name" "$mix" "$BS")
+for e in json.load(open('$CFG'))['experiments']: print(e['name'] + '|' + e['mixture'] + '|' + e.get('args',''))" | while IFS='|' read -r name mix extra; do
+  cmd=(sbatch -J "${name}_${BASE}" slurm/sft_one.run "$BASE" "$name" "$mix" "$BS" "$extra")
   if [ -n "$DRY" ]; then echo "${cmd[@]}"; else "${cmd[@]}"; fi
 done

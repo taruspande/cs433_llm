@@ -1,0 +1,17 @@
+{
+  "comment": "Third SFT sweep on preE (SFT-deep). Part 1 uses only existing sources. Part 2 (names ending _full) needs tinygsm_300k and metamathqa_full built on Jed and copied. Run: CFG=configs/sft_experiments_deep.json bash slurm/sft_sweep.sh",
+
+  "base_model_tag": "preE",
+
+  "device_batch_size": 32,
+  "experiments": [
+    {"name": "ctrl_repeat3",   "mixture": "gsm8k:12,mbpp:24,tinygsm:3,smoltalk:3"},
+    {"name": "all_ep2",        "mixture": "gsm8k:8,mbpp:16,tinygsm_100k:2,metamathqa_100k:2,magicoder:2,smoltalk:2"},
+    {"name": "all_gsm8k8",     "mixture": "gsm8k:8,mbpp:8,tinygsm_100k:1,metamathqa_100k:1,magicoder:1,smoltalk:1"},
+    {"name": "all_smol2",      "mixture": "gsm8k:4,mbpp:8,tinygsm_100k:1,metamathqa_100k:1,magicoder:1,smoltalk:2"},
+    {"name": "all_lr2x",       "mixture": "gsm8k:4,mbpp:8,tinygsm_100k:1,metamathqa_100k:1,magicoder:1,smoltalk:1", "args": "--matrix-lr=0.04 --unembedding-lr=0.008 --embedding-lr=0.6"},
+    {"name": "all_lrhalf",     "mixture": "gsm8k:4,mbpp:8,tinygsm_100k:1,metamathqa_100k:1,magicoder:1,smoltalk:1", "args": "--matrix-lr=0.01 --unembedding-lr=0.002 --embedding-lr=0.15"},
+    {"name": "full_all",       "mixture": "gsm8k:4,mbpp:8,tinygsm_300k:1,metamathqa_full:1,magicoder:1,smoltalk:1"},
+    {"name": "full_mbpp_magi", "mixture": "gsm8k:4,mbpp:16,tinygsm_300k:1,metamathqa_full:1,magicoder:3,smoltalk:1"}
+  ]
+}

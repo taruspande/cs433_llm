@@ -1,0 +1,18 @@
+#!/bin/bash
+#SBATCH --account=cs-433
+#SBATCH --partition=l40s --qos=academic
+#SBATCH --gres=gpu:1 --cpus-per-task=8 --mem=32G
+#SBATCH --time=04:00:00
+#SBATCH --output=/scratch/%u/cs433_llm/slurm/out/rl_%x.out
+# One RL run from an SFT checkpoint, then evaluation.
+#   sbatch -J <jobname> slurm/rl_one.run <sft_model_tag> <rl_output_tag> <math_tokens> <code_tokens>
+#   e.g. sbatch -J rl_preE slurm/rl_one.run sft_baseline_preE rl_preE 2e7 2e7
+export NANOCHAT_BASE_DIR=/scratch/$USER/cs433_llm/nanochat_data
+export OMP_NUM_THREADS=1
+cd /scratch/$USER/cs433_llm
+source .venv/bin/activate
+SFT="$1"; OUT="$2"; MATH="${3:-2e7}"; CODE="${4:-2e7}"
+mkdir -p results
+python -m scripts.plan_budget --rl-math-tokens $MATH --rl-code-tokens $CODE || true
+python -m scripts.chat_rl --model-tag=$SFT --output-tag=$OUT --math-tokens=$MATH --code-tokens=$CODE --run=dummy
+python -m scripts.evaluate --model=rl:$OUT --output=results/${OUT}.json

@@ -3,7 +3,7 @@
 #   bash slurm/sft_sweep.sh                      # base tag from the json
 #   BASE=preE_s1 bash slurm/sft_sweep.sh         # another base
 #   DRY=1 bash slurm/sft_sweep.sh                # print only
-CFG=configs/sft_experiments.json
+CFG="${CFG:-configs/sft_experiments.json}"
 BASE="${BASE:-$(python3 -c "import json;print(json.load(open('$CFG'))['base_model_tag'])")}"
 BS=$(python3 -c "import json;print(json.load(open('$CFG'))['device_batch_size'])")
 mkdir -p slurm/out

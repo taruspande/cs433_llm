@@ -1,0 +1,14 @@
+{
+  "comment": "Second SFT sweep on preE with the larger catalog sources (tinygsm_100k, metamathqa_100k, magicoder). Run: CFG=configs/sft_experiments_big.json bash slurm/sft_sweep.sh",
+
+  "base_model_tag": "preE",
+
+  "device_batch_size": 32,
+  "experiments": [
+    {"name": "big_tinygsm",        "mixture": "gsm8k:4,mbpp:8,tinygsm_100k:1,smoltalk:1"},
+    {"name": "big_metamath",       "mixture": "gsm8k:4,mbpp:8,tinygsm:1,metamathqa_100k:1,smoltalk:1"},
+    {"name": "big_magicoder",      "mixture": "gsm8k:4,mbpp:8,tinygsm:1,magicoder:1,smoltalk:1"},
+    {"name": "big_all",            "mixture": "gsm8k:4,mbpp:8,tinygsm_100k:1,metamathqa_100k:1,magicoder:1,smoltalk:1"},
+    {"name": "big_all_mbpp16",     "mixture": "gsm8k:4,mbpp:16,tinygsm_100k:1,metamathqa_100k:1,magicoder:1,smoltalk:1"}
+  ]
+}

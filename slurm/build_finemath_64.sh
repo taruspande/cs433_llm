@@ -1,5 +1,4 @@
 #!/bin/bash
-### RUN ON JED ###
 # Run on JED. Builds finemath_relevant_64 (all 64 FineMath-4+ files, is_relevant filter). The 20-shard build took ~50 min.
 #   bash slurm/build_finemath_64.sh
 mkdir -p slurm/out

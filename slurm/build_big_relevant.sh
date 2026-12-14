@@ -1,5 +1,4 @@
 #!/bin/bash
-### RUN ON JED ###
 # Build the larger task-relevant math/code sources, run on JED (CPU). One job per source, in parallel.
 #   bash slurm/build_big_relevant.sh
 # Then check:  ls $NANOCHAT_BASE_DIR/data/*/manifest.json   (finemath_relevant_20, codeparrot_relevant_10)

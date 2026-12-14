@@ -1,4 +1,5 @@
 #!/bin/bash
+### RUN ON JED ###
 # Run on JED (CPU). Builds the larger SFT sources and the fixed RL problems, as two parallel jobs.
 #   bash slurm/build_sft_rl.sh
 # Check afterwards: ls $NANOCHAT_BASE_DIR/data/sft/*/manifest.json $NANOCHAT_BASE_DIR/data/rl/*/manifest.json

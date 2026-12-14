@@ -1,4 +1,5 @@
 #!/bin/bash
+### RUN ON KUMA ###
 # Queue every experiment in configs/sft_experiments.json as its own 1-GPU job (they run in parallel). Run on KUMA, repo root.
 #   bash slurm/sft_sweep.sh                      # base tag from the json
 #   BASE=preE_s1 bash slurm/sft_sweep.sh         # another base

@@ -1,4 +1,5 @@
 #!/bin/bash
+### RUN ON KUMA ###
 # Queue the data ablation: every mixture x every seed, one 1-GPU job each.
 # Usage (from the repo root on the cluster):  bash slurm/submit_ablation.sh
 #   SEEDS="0 1 2" MIXES="abl_control abl_webclean" bash slurm/submit_ablation.sh   # override

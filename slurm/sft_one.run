@@ -14,5 +14,5 @@ BASE="$1"; NAME="$2"; MIX="$3"; BS="${4:-32}"; EXTRA="${5:-}"
 OUT="sft_${NAME}_${BASE}"
 mkdir -p results
 python -m scripts.chat_sft --model-tag=$BASE --output-tag=$OUT --mixture="$MIX" \
-    --device-batch-size=$BS $EXTRA --val-every=0 --save-every=25 --run=dummy
+    --device-batch-size=$BS $EXTRA --val-every=0 --save-every=-1 --run=dummy
 python -m scripts.evaluate --model=sft:$OUT --output=results/${NAME}_${BASE}.json

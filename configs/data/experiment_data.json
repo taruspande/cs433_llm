@@ -31,6 +31,7 @@
     "metamathqa_100k": {"registry": "metamathqa", "max_docs": 100000},
     "magicoder": {"registry": "magicoder"},
     "tinygsm_300k": {"registry": "tinygsm", "max_docs": 300000},
-    "metamathqa_full": {"registry": "metamathqa"}
+    "metamathqa_full": {"registry": "metamathqa"},
+    "tinygsm_all": {"registry": "tinygsm"}
   }
 }

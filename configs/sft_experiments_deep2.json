@@ -1,0 +1,12 @@
+{
+  "comment": "SFT-deep part 2 on preE: combine full sources with more GSM8K epochs, and the whole TinyGSM (tinygsm_all, built on Jed). Run: CFG=configs/sft_experiments_deep2.json bash slurm/sft_sweep.sh",
+
+  "base_model_tag": "preE",
+
+  "device_batch_size": 32,
+  "experiments": [
+    {"name": "full_gsm8k8",   "mixture": "gsm8k:8,mbpp:8,tinygsm_300k:1,metamathqa_full:1,magicoder:1,smoltalk:1"},
+    {"name": "full_gsm8k12",  "mixture": "gsm8k:12,mbpp:8,tinygsm_300k:1,metamathqa_full:1,magicoder:1,smoltalk:1"},
+    {"name": "tgall_gsm8k8",  "mixture": "gsm8k:8,mbpp:8,tinygsm_all:1,metamathqa_full:1,magicoder:1,smoltalk:1"}
+  ]
+}

@@ -19,7 +19,9 @@
 
     "finemath_relevant_20": {"registry": "finemath", "num_shards": 20, "filter": "filters.finemath:is_relevant"},
     "codeparrot_relevant_10": {"registry": "codeparrot", "num_shards": 10, "filter": "filters.codeparrot:is_relevant"},
-    "finemath_relevant_64": {"registry": "finemath", "num_shards": 64, "filter": "filters.finemath:is_relevant"}
+    "finemath_relevant_64": {"registry": "finemath", "num_shards": 64, "filter": "filters.finemath:is_relevant"},
+    "finemath_v2_64": {"registry": "finemath", "num_shards": 64, "filter": "filters.finemath:is_relevant_v2"},
+    "codeparrot_v2_10": {"registry": "codeparrot", "num_shards": 10, "filter": "filters.codeparrot:is_relevant_v2"}
     
   },
   "sft": {

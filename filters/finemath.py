@@ -31,3 +31,25 @@ def is_relevant(document, _record):
     score += bool(ANSWER.search(document))                                  # bonus for an explicit final numeric answer
     score += len(WORDY.findall(document)) >= 3                              # bonus for everyday word-problem language
     return score >= 1                                                       # keep documents with at least one of the three signals
+
+
+# ---- v2 (task-aware, density based; see tracker E26) ------------------------------------------------------------
+# wider arithmetic step: chains "a + b * c = d", \times / \cdot, and "a plus b equals c"
+_NUM = r"\$?-?\d[\d,.]*"
+_OP = r"(?:[-+*/x×÷]|\\times|\\cdot|\\div|plus|minus|times|divided by)"
+ARITH2 = re.compile(_NUM + r"(?:\s*" + _OP + r"\s*" + _NUM + r")+\s*(?:=|equals|is)\s*" + _NUM, re.I)
+HEAD = 4000     # the data loader crops each document to one 1024-token row (~4000 chars): judge what the model actually sees
+
+def is_relevant_v2(document, _record):
+    head = document[:HEAD]
+    if len(head) < 300: return False
+    if len(HEAVY_TEX.findall(head)) > 3: return False                       # same exclusions as v1, applied to the visible part
+    if len(PROOF.findall(head)) > 1: return False
+    if head.count("$") > 0.02 * len(head): return False
+    steps = len(ARITH2.findall(head))
+    if steps < 2: return False
+    if steps / (len(head) / 1000) < 1.0: return False                      # density: at least 1 worked step per 1000 chars
+    score = steps >= 4
+    score += bool(ANSWER.search(head))
+    score += len(WORDY.findall(head)) >= 3
+    return score >= 1

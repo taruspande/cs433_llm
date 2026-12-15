@@ -43,3 +43,20 @@ def is_relevant(document, record):
 def dedup_clean(doc, record):
     # clean first; only clean docs go through dedup and its MinHash index
     return is_clean(doc, record) and near_dedup(doc, record)
+
+# ---- v2 (MBPP-like: short self-contained returning functions with a docstring; see tracker E26) ------------------
+def is_relevant_v2(document, record):
+    if not is_relevant(document, record): return False                     # v1: valid Python 3, no frameworks, a returning function
+    tree = ast.parse(document)
+    nclass = sum(isinstance(n, ast.ClassDef) for n in ast.walk(tree))
+    if nclass > 2: return False                                             # drop class-heavy / OOP plumbing files
+    short_ret = False
+    for f in ast.walk(tree):
+        if isinstance(f, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            span = (getattr(f, "end_lineno", f.lineno) or f.lineno) - f.lineno + 1
+            if span <= 40 and any(isinstance(n, ast.Return) and n.value is not None for n in ast.walk(f)):
+                short_ret = True; break
+    if not short_ret: return False                                          # require a short (<=40 lines) function that returns a value
+    has_doc = any(ast.get_docstring(n) for n in ast.walk(tree)
+                  if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.Module)))
+    return has_doc                                                          # require a docstring (problem statement like text)

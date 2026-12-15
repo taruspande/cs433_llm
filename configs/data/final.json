@@ -1,0 +1,16 @@
+{
+  "comment": "Data for the final submission (runs/experiment.sh): only the sources the final model uses. The fineweb entry is the fixed one the tokenizer is trained on.",
+  "pretrain": {
+    "fineweb": {"registry": "fineweb", "num_shards": 4},
+    "finemath_relevant_64": {"registry": "finemath", "num_shards": 64, "filter": "filters.finemath:is_relevant"},
+    "codeparrot_relevant_10": {"registry": "codeparrot", "num_shards": 10, "filter": "filters.codeparrot:is_relevant"}
+  },
+  "sft": {
+    "gsm8k": {"registry": "gsm8k"},
+    "mbpp": {"registry": "mbpp"},
+    "tinygsm_300k": {"registry": "tinygsm", "max_docs": 300000},
+    "metamathqa_full": {"registry": "metamathqa"},
+    "magicoder": {"registry": "magicoder"},
+    "smoltalk": {"registry": "smoltalk", "max_docs": 46000}
+  }
+}

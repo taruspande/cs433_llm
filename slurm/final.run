@@ -1,0 +1,12 @@
+#!/bin/bash
+#SBATCH --account=cs-433
+#SBATCH --partition=l40s --qos=academic
+#SBATCH --gres=gpu:1 --cpus-per-task=8 --mem=32G
+#SBATCH --time=07:00:00
+#SBATCH --output=/scratch/%u/cs433_llm/slurm/out/final_%j.out
+# Final end-to-end reproduction on KUMA: pretrain + SFT + evaluate + submission, via runs/experiment.sh.
+# Data and tokenizer are already built in nanochat_data, so SKIP_DATA=1.
+#   sbatch --exclude=kl020 -J final slurm/final.run
+export NANOCHAT_BASE_DIR=/scratch/$USER/cs433_llm/nanochat_data
+cd /scratch/$USER/cs433_llm
+SKIP_DATA=1 bash runs/experiment.sh

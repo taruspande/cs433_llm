@@ -139,3 +139,54 @@ Downloaded 00009.parquet
 Downloaded 00000.parquet
 Downloaded 00003.parquet
 Downloaded 00004.parquet
+[codeparrot_relevant_10] part 1/10: 17,957 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 2/10: 17,240 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 3/10: 17,279 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 4/10: 17,550 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 5/10: 17,362 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 6/10: 18,061 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 7/10: 17,870 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 8/10: 18,019 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 9/10: 17,856 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 10/10: 15,653 unique documents, 0 contaminated
+[codeparrot_relevant_10] built: {'raw': 477028, 'empty': 0, 'filtered': 300380, 'duplicates': 1801, 'contaminated': 0, 'train': 173052, 'val': 1795} -> /scratch/pande/verify_data/data/codeparrot_relevant_10 (fingerprint cf7692190f65)
+=== sft source 'gsm8k': {'registry': 'gsm8k'}
+Downloading https://huggingface.co/api/datasets/openai/gsm8k/parquet/main/train/0.parquet ...
+[gsm8k] part 1/1: 7,473 unique documents, 0 contaminated
+[gsm8k] built: {'raw': 7473, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 7100, 'val': 373} -> /scratch/pande/verify_data/data/sft/gsm8k (fingerprint 041b5f20507a)
+=== sft source 'mbpp': {'registry': 'mbpp'}
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/train/0.parquet ...
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/prompt/0.parquet ...
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/validation/0.parquet ...
+[mbpp] part 1/1: 474 unique documents, 5 contaminated
+[mbpp] built: {'raw': 474, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 5, 'train': 446, 'val': 23} -> /scratch/pande/verify_data/data/sft/mbpp (fingerprint b141a30b4cec)
+=== sft source 'tinygsm_300k': {'registry': 'tinygsm', 'max_docs': 300000}
+Downloading https://huggingface.co/api/datasets/TinyGSM/TinyGSM/parquet/default/train/0.parquet ...
+[tinygsm_300k] part 1/1: 679,633 unique documents, 1 contaminated
+[tinygsm_300k] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 1, 'train': 300000, 'val': 500} -> /scratch/pande/verify_data/data/sft/tinygsm_300k (fingerprint d9fe02320b57)
+=== sft source 'metamathqa_full': {'registry': 'metamathqa'}
+Downloading https://huggingface.co/api/datasets/meta-math/MetaMathQA/parquet/default/train/0.parquet ...
+[metamathqa_full] part 1/1: 233,709 unique documents, 0 contaminated
+[metamathqa_full] built: {'raw': 240000, 'empty': 0, 'filtered': 0, 'duplicates': 6291, 'contaminated': 0, 'train': 233209, 'val': 500} -> /scratch/pande/verify_data/data/sft/metamathqa_full (fingerprint 1fdb072cdec5)
+=== sft source 'magicoder': {'registry': 'magicoder'}
+Downloading https://huggingface.co/api/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K/parquet/default/train/0.parquet ...
+[magicoder] part 1/1: 38,284 unique documents, 0 contaminated
+[magicoder] built: {'raw': 38284, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 37784, 'val': 500} -> /scratch/pande/verify_data/data/sft/magicoder (fingerprint bd343186f6f0)
+=== sft source 'smoltalk': {'registry': 'smoltalk', 'max_docs': 46000}
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/0.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/1.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/2.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/3.parquet ...
+[smoltalk] part 1/1: 460,212 unique documents, 5 contaminated
+[smoltalk] built: {'raw': 460341, 'empty': 0, 'filtered': 0, 'duplicates': 129, 'contaminated': 5, 'train': 46000, 'val': 500} -> /scratch/pande/verify_data/data/sft/smoltalk (fingerprint 68317451f44f)
+
+Summary:
+  pretrain            fineweb: train 4,182,360 | val 2,000 | duplicates 4,070 | contaminated 0 | fingerprint 3ffcc40e161c
+  pretrain finemath_relevant_64: train 564,575 | val 910 | duplicates 0 | contaminated 29 | fingerprint 785cb370fed1
+  pretrain codeparrot_relevant_10: train 173,052 | val 1,795 | duplicates 1,801 | contaminated 0 | fingerprint cf7692190f65
+       sft              gsm8k: train 7,100 | val 373 | duplicates 0 | contaminated 0 | fingerprint 041b5f20507a
+       sft               mbpp: train 446 | val 23 | duplicates 0 | contaminated 5 | fingerprint b141a30b4cec
+       sft       tinygsm_300k: train 300,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint d9fe02320b57
+       sft    metamathqa_full: train 233,209 | val 500 | duplicates 6,291 | contaminated 0 | fingerprint 1fdb072cdec5
+       sft          magicoder: train 37,784 | val 500 | duplicates 0 | contaminated 0 | fingerprint bd343186f6f0
+       sft           smoltalk: train 46,000 | val 500 | duplicates 129 | contaminated 5 | fingerprint 68317451f44f

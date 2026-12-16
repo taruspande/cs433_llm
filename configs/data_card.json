@@ -1,0 +1,43 @@
+{
+  "team": "<team name>",
+  "sources": [
+    {
+      "name": "codeparrot_relevant_10",
+      "how_used": "Pretraining, mixture share 0.35. Rule-based filter filters.codeparrot:is_relevant keeps documents that are valid Python 3 (ast.parse), define at least one function with a value-returning statement, and do not import web/app frameworks (django, flask, ...) or come from boilerplate paths (migrations, settings, setup). It only selects documents; text is never modified. About 5 epochs over the kept pool."
+    },
+    {
+      "name": "finemath_relevant_64",
+      "how_used": "Pretraining, mixture share 0.60. Rule-based filter filters.finemath:is_relevant keeps documents with at least two worked arithmetic steps of the form 'a op b = c' plus at least one of: >=4 steps, an explicit final numeric answer, everyday word-problem language; it drops proof-style text and LaTeX-dense text. It only selects documents; text is never modified. About 2.6 epochs over the kept pool."
+    },
+    {
+      "name": "fineweb",
+      "how_used": "Pretraining mixture share 0.05 of the sampled tokens (fixed 4 shards, unfiltered; also the tokenizer's training source)."
+    },
+    {
+      "name": "gsm8k",
+      "how_used": "SFT, repeated 8 times (mixture weight 8). Catalog post-training set; no validation problems used."
+    },
+    {
+      "name": "magicoder",
+      "how_used": "SFT, weight 1 (all kept documents once)."
+    },
+    {
+      "name": "mbpp",
+      "how_used": "SFT, weight 8 (catalog train split; documents overlapping the validation suite removed by the pipeline's decontamination)."
+    },
+    {
+      "name": "metamathqa_full",
+      "how_used": "SFT, weight 1 (all documents once)."
+    },
+    {
+      "name": "smoltalk",
+      "how_used": "SFT, weight 1, first 46,000 documents (max_docs), to keep general chat formatting."
+    },
+    {
+      "name": "tinygsm_300k",
+      "how_used": "SFT, weight 1, first 300,000 TinyGSM documents (max_docs), after the pipeline's dedup."
+    }
+  ],
+  "notes": "All data comes from the course catalog; no pretrained weights, no synthetic data of ours, no closed-model APIs. Selection is rule-based only (no model): data_flops = 0 for every source. Filters only select documents, they never change text. Disclosure: the FineMath and CodeParrot relevance filters were designed with the format of the evaluation tasks in mind (arithmetic and GSM8K-style steps, short Python functions), but no test or validation data was used to build them. Ablation: the same recipe without the relevance filters (unfiltered finemath/codeparrot at the same shares) scored 31.3 vs about 39 with them, almost entirely in the arithmetic task (16.5 vs ~40). Pretraining mixture: fineweb 0.05 / finemath_relevant_64 0.60 / codeparrot_relevant_10 0.35, 5000 iterations of 512 sequences x 1024 tokens, d12. SFT mixture (weights = repetitions): gsm8k 8, mbpp 8, tinygsm_300k 1, metamathqa_full 1, magicoder 1, smoltalk 1; one pass. Exploration compute outside the submitted lineage (many d12 pretrainings, SFT sweeps, RL runs) is not part of C_total; see the report. Reproduction is statistical: the same recipe and seed scored 37.4 to 40.9 across reruns (GPU nondeterminism).",
+  "data_flops": 0.0
+}

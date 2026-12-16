@@ -77,4 +77,4 @@ $LAUNCH scripts.chat_sft $SEP \
 $LAUNCH scripts.evaluate $SEP --model sft:$SFT_TAG --output results/${SFT_TAG}.json
 
 # Package the submission (then fill in submission/data_card.json)
-python -m scripts.make_submission --model sft:$SFT_TAG --runner runs/experiment.sh --out submission
+python -m scripts.make_submission --model sft:$SFT_TAG --runner runs/experiment.sh --data-card configs/data_card.json --out submission

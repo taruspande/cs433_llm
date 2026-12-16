@@ -3,11 +3,11 @@
   "sources": [
     {
       "name": "codeparrot_relevant_10",
-      "how_used": "Pretraining, mixture share 0.35. Rule-based filter filters.codeparrot:is_relevant keeps documents that are valid Python 3 (ast.parse), define at least one function with a value-returning statement, and do not import web/app frameworks (django, flask, ...) or come from boilerplate paths (migrations, settings, setup). It only selects documents; text is never modified. About 5 epochs over the kept pool."
+      "how_used": "Pretraining, mixture share 0.35. Rule-based filter filters.codeparrot:is_relevant keeps documents that are valid Python 3 (ast.parse), define at least one function with a value-returning statement, and do not import web/app frameworks (django, flask, ...) or come from boilerplate paths (migrations, settings, setup). It only selects documents; text is never modified."
     },
     {
       "name": "finemath_relevant_64",
-      "how_used": "Pretraining, mixture share 0.60. Rule-based filter filters.finemath:is_relevant keeps documents with at least two worked arithmetic steps of the form 'a op b = c' plus at least one of: >=4 steps, an explicit final numeric answer, everyday word-problem language; it drops proof-style text and LaTeX-dense text. It only selects documents; text is never modified. About 2.6 epochs over the kept pool."
+      "how_used": "Pretraining, mixture share 0.60. Rule-based filter filters.finemath:is_relevant keeps documents with at least two worked arithmetic steps of the form 'a op b = c' plus at least one of: >=4 steps, an explicit final numeric answer, everyday word-problem language; it drops proof-style text and LaTeX-dense text. It only selects documents; text is never modified."
     },
     {
       "name": "fineweb",

@@ -1,0 +1,18 @@
+=== pretrain source 'codeparrot_relevant_10': {'registry': 'codeparrot', 'num_shards': 10, 'filter': 'filters.codeparrot:is_relevant'}
+Downloaded 00005.parquet
+Downloaded 00008.parquet
+Downloaded 00006.parquet
+[codeparrot_relevant_10] part 1/10: 17,957 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 2/10: 17,240 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 3/10: 17,279 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 4/10: 17,550 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 5/10: 17,362 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 6/10: 18,061 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 7/10: 17,870 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 8/10: 18,019 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 9/10: 17,856 unique documents, 0 contaminated
+[codeparrot_relevant_10] part 10/10: 15,653 unique documents, 0 contaminated
+[codeparrot_relevant_10] built: {'raw': 477028, 'empty': 0, 'filtered': 300380, 'duplicates': 1801, 'contaminated': 0, 'train': 173052, 'val': 1795} -> /scratch/pande/cs433_llm/nanochat_data/data/codeparrot_relevant_10 (fingerprint cf7692190f65)
+
+Summary:
+  pretrain codeparrot_relevant_10: train 173,052 | val 1,795 | duplicates 1,801 | contaminated 0 | fingerprint cf7692190f65

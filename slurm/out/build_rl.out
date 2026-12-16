@@ -1,0 +1,14 @@
+=== rl source 'gsm8k': {'registry': 'gsm8k'}
+[gsm8k] part 1/1: 7,471 unique documents, 0 contaminated
+[gsm8k] built: {'raw': 7473, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 2, 'train': 7098, 'val': 373} -> /scratch/pande/cs433_llm/nanochat_data/data/rl/gsm8k (fingerprint e03f6abf66c5)
+=== rl source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 50000}
+[tinygsm] part 1/1: 679,578 unique documents, 0 contaminated
+[tinygsm] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 55, 'train': 50000, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/rl/tinygsm (fingerprint 063b14ebd412)
+=== rl source 'mbpp': {'registry': 'mbpp'}
+[mbpp] part 1/1: 442 unique documents, 0 contaminated
+[mbpp] built: {'raw': 474, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 32, 'train': 420, 'val': 22} -> /scratch/pande/cs433_llm/nanochat_data/data/rl/mbpp (fingerprint 8261ef1acc2f)
+
+Summary:
+        rl              gsm8k: train 7,098 | val 373 | duplicates 0 | contaminated 2 | fingerprint e03f6abf66c5
+        rl            tinygsm: train 50,000 | val 500 | duplicates 17,197 | contaminated 55 | fingerprint 063b14ebd412
+        rl               mbpp: train 420 | val 22 | duplicates 0 | contaminated 32 | fingerprint 8261ef1acc2f

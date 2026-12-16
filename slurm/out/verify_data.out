@@ -1,0 +1,141 @@
+=== pretrain source 'fineweb': {'registry': 'fineweb', 'num_shards': 4}
+Downloaded 00003.parquet
+Downloaded 00000.parquet
+Downloaded 00001.parquet
+Downloaded 00002.parquet
+[fineweb] part 1/4: 1,048,417 unique documents, 0 contaminated
+[fineweb] part 2/4: 1,045,932 unique documents, 0 contaminated
+[fineweb] part 3/4: 1,045,326 unique documents, 0 contaminated
+[fineweb] part 4/4: 1,044,685 unique documents, 0 contaminated
+[fineweb] built: {'raw': 4188430, 'empty': 0, 'filtered': 0, 'duplicates': 4070, 'contaminated': 0, 'train': 4182360, 'val': 2000} -> /scratch/pande/verify_data/data/fineweb (fingerprint 3ffcc40e161c)
+=== pretrain source 'finemath_relevant_64': {'registry': 'finemath', 'num_shards': 64, 'filter': 'filters.finemath:is_relevant'}
+Downloaded 00014.parquet
+Downloaded 00022.parquet
+Downloaded 00048.parquet
+Downloaded 00053.parquet
+Downloaded 00003.parquet
+Downloaded 00019.parquet
+Downloaded 00004.parquet
+Downloaded 00020.parquet
+Downloaded 00037.parquet
+Downloaded 00050.parquet
+Downloaded 00000.parquet
+Downloaded 00029.parquet
+Downloaded 00035.parquet
+Downloaded 00047.parquet
+Downloaded 00009.parquet
+Downloaded 00016.parquet
+Downloaded 00018.parquet
+Downloaded 00032.parquet
+Downloaded 00039.parquet
+Downloaded 00011.parquet
+Downloaded 00017.parquet
+Downloaded 00041.parquet
+Downloaded 00059.parquet
+Downloaded 00005.parquet
+Downloaded 00024.parquet
+Downloaded 00036.parquet
+Downloaded 00056.parquet
+Downloaded 00013.parquet
+Downloaded 00025.parquet
+Downloaded 00034.parquet
+Downloaded 00057.parquet
+Downloaded 00007.parquet
+Downloaded 00033.parquet
+Downloaded 00042.parquet
+Downloaded 00061.parquet
+Downloaded 00002.parquet
+Downloaded 00026.parquet
+Downloaded 00051.parquet
+Downloaded 00058.parquet
+Downloaded 00015.parquet
+Downloaded 00030.parquet
+Downloaded 00046.parquet
+Downloaded 00054.parquet
+Downloaded 00012.parquet
+Downloaded 00027.parquet
+Downloaded 00045.parquet
+Downloaded 00052.parquet
+Downloaded 00062.parquet
+Downloaded 00006.parquet
+Downloaded 00031.parquet
+Downloaded 00044.parquet
+Downloaded 00008.parquet
+Downloaded 00023.parquet
+Downloaded 00040.parquet
+Downloaded 00055.parquet
+[finemath_relevant_64] part 1/64: 9,106 unique documents, 0 contaminated
+[finemath_relevant_64] part 2/64: 8,763 unique documents, 0 contaminated
+[finemath_relevant_64] part 3/64: 8,834 unique documents, 0 contaminated
+[finemath_relevant_64] part 4/64: 8,882 unique documents, 0 contaminated
+[finemath_relevant_64] part 5/64: 8,709 unique documents, 0 contaminated
+[finemath_relevant_64] part 6/64: 8,710 unique documents, 1 contaminated
+[finemath_relevant_64] part 7/64: 8,871 unique documents, 1 contaminated
+[finemath_relevant_64] part 8/64: 8,723 unique documents, 2 contaminated
+[finemath_relevant_64] part 9/64: 8,829 unique documents, 0 contaminated
+[finemath_relevant_64] part 10/64: 8,938 unique documents, 0 contaminated
+[finemath_relevant_64] part 11/64: 8,890 unique documents, 0 contaminated
+[finemath_relevant_64] part 12/64: 8,825 unique documents, 1 contaminated
+[finemath_relevant_64] part 13/64: 8,685 unique documents, 0 contaminated
+[finemath_relevant_64] part 14/64: 8,971 unique documents, 1 contaminated
+[finemath_relevant_64] part 15/64: 8,810 unique documents, 1 contaminated
+[finemath_relevant_64] part 16/64: 8,873 unique documents, 0 contaminated
+[finemath_relevant_64] part 17/64: 8,752 unique documents, 1 contaminated
+[finemath_relevant_64] part 18/64: 8,905 unique documents, 1 contaminated
+[finemath_relevant_64] part 19/64: 8,602 unique documents, 2 contaminated
+[finemath_relevant_64] part 20/64: 8,764 unique documents, 0 contaminated
+[finemath_relevant_64] part 21/64: 8,882 unique documents, 0 contaminated
+[finemath_relevant_64] part 22/64: 8,801 unique documents, 0 contaminated
+[finemath_relevant_64] part 23/64: 8,874 unique documents, 0 contaminated
+[finemath_relevant_64] part 24/64: 8,946 unique documents, 1 contaminated
+[finemath_relevant_64] part 25/64: 8,814 unique documents, 0 contaminated
+[finemath_relevant_64] part 26/64: 8,811 unique documents, 0 contaminated
+[finemath_relevant_64] part 27/64: 8,913 unique documents, 1 contaminated
+[finemath_relevant_64] part 28/64: 8,916 unique documents, 0 contaminated
+[finemath_relevant_64] part 29/64: 8,757 unique documents, 0 contaminated
+[finemath_relevant_64] part 30/64: 8,839 unique documents, 0 contaminated
+[finemath_relevant_64] part 31/64: 8,807 unique documents, 1 contaminated
+[finemath_relevant_64] part 32/64: 8,771 unique documents, 1 contaminated
+[finemath_relevant_64] part 33/64: 8,703 unique documents, 0 contaminated
+[finemath_relevant_64] part 34/64: 8,893 unique documents, 1 contaminated
+[finemath_relevant_64] part 35/64: 8,967 unique documents, 0 contaminated
+[finemath_relevant_64] part 36/64: 8,917 unique documents, 0 contaminated
+[finemath_relevant_64] part 37/64: 9,081 unique documents, 0 contaminated
+[finemath_relevant_64] part 38/64: 8,890 unique documents, 1 contaminated
+[finemath_relevant_64] part 39/64: 8,864 unique documents, 0 contaminated
+[finemath_relevant_64] part 40/64: 8,787 unique documents, 0 contaminated
+[finemath_relevant_64] part 41/64: 8,901 unique documents, 0 contaminated
+[finemath_relevant_64] part 42/64: 8,895 unique documents, 1 contaminated
+[finemath_relevant_64] part 43/64: 8,769 unique documents, 0 contaminated
+[finemath_relevant_64] part 44/64: 8,931 unique documents, 1 contaminated
+[finemath_relevant_64] part 45/64: 8,671 unique documents, 0 contaminated
+[finemath_relevant_64] part 46/64: 8,726 unique documents, 0 contaminated
+[finemath_relevant_64] part 47/64: 8,804 unique documents, 0 contaminated
+[finemath_relevant_64] part 48/64: 8,754 unique documents, 0 contaminated
+[finemath_relevant_64] part 49/64: 8,860 unique documents, 1 contaminated
+[finemath_relevant_64] part 50/64: 8,650 unique documents, 1 contaminated
+[finemath_relevant_64] part 51/64: 8,820 unique documents, 0 contaminated
+[finemath_relevant_64] part 52/64: 8,907 unique documents, 0 contaminated
+[finemath_relevant_64] part 53/64: 8,936 unique documents, 0 contaminated
+[finemath_relevant_64] part 54/64: 8,785 unique documents, 3 contaminated
+[finemath_relevant_64] part 55/64: 8,883 unique documents, 1 contaminated
+[finemath_relevant_64] part 56/64: 8,764 unique documents, 1 contaminated
+[finemath_relevant_64] part 57/64: 9,025 unique documents, 1 contaminated
+[finemath_relevant_64] part 58/64: 8,833 unique documents, 0 contaminated
+[finemath_relevant_64] part 59/64: 8,835 unique documents, 0 contaminated
+[finemath_relevant_64] part 60/64: 8,849 unique documents, 1 contaminated
+[finemath_relevant_64] part 61/64: 8,717 unique documents, 1 contaminated
+[finemath_relevant_64] part 62/64: 8,904 unique documents, 0 contaminated
+[finemath_relevant_64] part 63/64: 8,797 unique documents, 0 contaminated
+[finemath_relevant_64] part 64/64: 8,823 unique documents, 0 contaminated
+[finemath_relevant_64] built: {'raw': 6699493, 'empty': 0, 'filtered': 6133979, 'duplicates': 0, 'contaminated': 29, 'train': 564575, 'val': 910} -> /scratch/pande/verify_data/data/finemath_relevant_64 (fingerprint 785cb370fed1)
+=== pretrain source 'codeparrot_relevant_10': {'registry': 'codeparrot', 'num_shards': 10, 'filter': 'filters.codeparrot:is_relevant'}
+Downloaded 00001.parquet
+Downloaded 00007.parquet
+Downloaded 00005.parquet
+Downloaded 00002.parquet
+Downloaded 00008.parquet
+Downloaded 00009.parquet
+Downloaded 00000.parquet
+Downloaded 00003.parquet
+Downloaded 00004.parquet

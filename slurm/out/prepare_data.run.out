@@ -1,0 +1,83 @@
+=== pretrain source 'finemath': {'registry': 'finemath', 'num_shards': 5}
+=== pretrain source 'fineweb_clean': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.fineweb:document_quality'}
+Downloaded 00001.parquet
+Downloaded 00000.parquet
+Downloaded 00002.parquet
+Downloaded 00003.parquet
+Downloaded 00004.parquet
+[finemath] part 1/5: 104,680 unique documents, 0 contaminated
+[finemath] part 2/5: 104,680 unique documents, 1 contaminated
+[finemath] part 3/5: 104,680 unique documents, 1 contaminated
+[finemath] part 4/5: 104,680 unique documents, 0 contaminated
+[finemath] part 5/5: 104,680 unique documents, 0 contaminated
+[finemath] built: {'raw': 523400, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 2, 'train': 521398, 'val': 2000} -> /scratch/pande/cs433_llm/nanochat_data/data/finemath (fingerprint 2cd302154afc)
+=== pretrain source 'finemath_clean': {'registry': 'finemath', 'num_shards': 5, 'filter': 'filters.finemath:is_clean'}
+[finemath_clean] part 1/5: 54,962 unique documents, 0 contaminated
+[finemath_clean] part 2/5: 55,255 unique documents, 1 contaminated
+[finemath_clean] part 3/5: 55,300 unique documents, 1 contaminated
+[finemath_clean] part 4/5: 55,056 unique documents, 0 contaminated
+[finemath_clean] part 5/5: 55,110 unique documents, 0 contaminated
+[finemath_clean] built: {'raw': 523400, 'empty': 0, 'filtered': 247717, 'duplicates': 0, 'contaminated': 2, 'train': 273681, 'val': 2000} -> /scratch/pande/cs433_llm/nanochat_data/data/finemath_clean (fingerprint fb3c7e99126a)
+=== pretrain source 'codeparrot': {'registry': 'codeparrot', 'num_shards': 5}
+Downloaded 00002.parquet
+Downloaded 00000.parquet
+Downloaded 00001.parquet
+[codeparrot] part 1/5: 49,796 unique documents, 0 contaminated
+[codeparrot] part 2/5: 48,161 unique documents, 0 contaminated
+[codeparrot] part 3/5: 46,899 unique documents, 0 contaminated
+[codeparrot] part 4/5: 48,409 unique documents, 0 contaminated
+[codeparrot] part 5/5: 46,595 unique documents, 0 contaminated
+[codeparrot] built: {'raw': 241831, 'empty': 0, 'filtered': 0, 'duplicates': 1971, 'contaminated': 0, 'train': 237860, 'val': 2000} -> /scratch/pande/cs433_llm/nanochat_data/data/codeparrot (fingerprint 94a3c11f40d0)
+=== pretrain source 'codeparrot_clean': {'registry': 'codeparrot', 'num_shards': 5, 'filter': 'filters.codeparrot:is_clean'}
+[fineweb] part 1/4: 1,048,417 unique documents, 0 contaminated
+[fineweb] part 2/4: 1,045,932 unique documents, 0 contaminated
+[fineweb] part 3/4: 1,045,326 unique documents, 0 contaminated
+[fineweb] part 4/4: 1,044,685 unique documents, 0 contaminated
+[fineweb] built: {'raw': 4188430, 'empty': 0, 'filtered': 0, 'duplicates': 4070, 'contaminated': 0, 'train': 4182360, 'val': 2000} -> /scratch/pande/cs433_llm/nanochat_data/data/fineweb (fingerprint 3ffcc40e161c)
+=== pretrain source 'fineweb_dedup': {'registry': 'fineweb', 'num_shards': 4, 'filter': 'filters.common:near_dedup'}
+[codeparrot_clean] part 1/5: 36,476 unique documents, 0 contaminated
+[codeparrot_clean] part 2/5: 35,142 unique documents, 0 contaminated
+[codeparrot_clean] part 3/5: 34,041 unique documents, 0 contaminated
+[codeparrot_clean] part 4/5: 35,139 unique documents, 0 contaminated
+[codeparrot_clean] part 5/5: 33,874 unique documents, 0 contaminated
+[codeparrot_clean] built: {'raw': 241831, 'empty': 0, 'filtered': 65719, 'duplicates': 1440, 'contaminated': 0, 'train': 172672, 'val': 2000} -> /scratch/pande/cs433_llm/nanochat_data/data/codeparrot_clean (fingerprint 8895737b1a68)
+=== sft source 'gsm8k': {'registry': 'gsm8k'}
+Downloading https://huggingface.co/api/datasets/openai/gsm8k/parquet/main/train/0.parquet ...
+[gsm8k] part 1/1: 7,473 unique documents, 0 contaminated
+[gsm8k] built: {'raw': 7473, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 7100, 'val': 373} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/gsm8k (fingerprint 041b5f20507a)
+=== sft source 'mbpp': {'registry': 'mbpp'}
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/train/0.parquet ...
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/prompt/0.parquet ...
+Downloading https://huggingface.co/api/datasets/google-research-datasets/mbpp/parquet/full/validation/0.parquet ...
+[mbpp] part 1/1: 474 unique documents, 5 contaminated
+[mbpp] built: {'raw': 474, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 5, 'train': 446, 'val': 23} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/mbpp (fingerprint b141a30b4cec)
+=== sft source 'tinygsm': {'registry': 'tinygsm', 'max_docs': 21000}
+Downloading https://huggingface.co/api/datasets/TinyGSM/TinyGSM/parquet/default/train/0.parquet ...
+[tinygsm] part 1/1: 679,633 unique documents, 1 contaminated
+[tinygsm] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 1, 'train': 21000, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/tinygsm (fingerprint 43de51a8a38a)
+=== sft source 'smoltalk': {'registry': 'smoltalk', 'max_docs': 46000}
+slurmstepd: error: *** JOB 42741589 ON jst050 CANCELLED AT 2026-12-12T02:01:37 ***
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/0.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/1.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/2.parquet ...
+Downloading https://huggingface.co/api/datasets/HuggingFaceTB/smol-smoltalk/parquet/default/train/3.parquet ...
+[smoltalk] part 1/1: 460,212 unique documents, 5 contaminated
+[smoltalk] built: {'raw': 460341, 'empty': 0, 'filtered': 0, 'duplicates': 129, 'contaminated': 5, 'train': 46000, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/smoltalk (fingerprint 68317451f44f)
+
+Summary:
+  pretrain           finemath: train 521,398 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint 2cd302154afc
+  pretrain     finemath_clean: train 273,681 | val 2,000 | duplicates 0 | contaminated 2 | fingerprint fb3c7e99126a
+  pretrain         codeparrot: train 237,860 | val 2,000 | duplicates 1,971 | contaminated 0 | fingerprint 94a3c11f40d0
+  pretrain   codeparrot_clean: train 172,672 | val 2,000 | duplicates 1,440 | contaminated 0 | fingerprint 8895737b1a68
+       sft              gsm8k: train 7,100 | val 373 | duplicates 0 | contaminated 0 | fingerprint 041b5f20507a
+       sft               mbpp: train 446 | val 23 | duplicates 0 | contaminated 5 | fingerprint b141a30b4cec
+       sft            tinygsm: train 21,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint 43de51a8a38a
+       sft           smoltalk: train 46,000 | val 500 | duplicates 129 | contaminated 5 | fingerprint 68317451f44f
+[fineweb_clean] part 1/4: 888,802 unique documents, 0 contaminated
+[fineweb_clean] part 2/4: 888,648 unique documents, 0 contaminated
+[fineweb_clean] part 3/4: 887,857 unique documents, 0 contaminated
+[fineweb_clean] part 4/4: 886,366 unique documents, 0 contaminated
+[fineweb_clean] built: {'raw': 4188430, 'empty': 0, 'filtered': 633345, 'duplicates': 3412, 'contaminated': 0, 'train': 3549673, 'val': 2000} -> /scratch/pande/cs433_llm/nanochat_data/data/fineweb_clean (fingerprint 6f6ce64c6bc3)
+
+Summary:
+  pretrain      fineweb_clean: train 3,549,673 | val 2,000 | duplicates 3,412 | contaminated 0 | fingerprint 6f6ce64c6bc3

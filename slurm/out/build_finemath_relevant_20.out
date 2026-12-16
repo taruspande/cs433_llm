@@ -1,0 +1,36 @@
+=== pretrain source 'finemath_relevant_20': {'registry': 'finemath', 'num_shards': 20, 'filter': 'filters.finemath:is_relevant'}
+Downloaded 00005.parquet
+Downloaded 00012.parquet
+Downloaded 00013.parquet
+Downloaded 00006.parquet
+Downloaded 00007.parquet
+Downloaded 00014.parquet
+Downloaded 00015.parquet
+Downloaded 00010.parquet
+Downloaded 00011.parquet
+Downloaded 00018.parquet
+Downloaded 00019.parquet
+[finemath_relevant_20] part 1/20: 9,106 unique documents, 0 contaminated
+[finemath_relevant_20] part 2/20: 8,763 unique documents, 0 contaminated
+[finemath_relevant_20] part 3/20: 8,834 unique documents, 0 contaminated
+[finemath_relevant_20] part 4/20: 8,882 unique documents, 0 contaminated
+[finemath_relevant_20] part 5/20: 8,709 unique documents, 0 contaminated
+[finemath_relevant_20] part 6/20: 8,710 unique documents, 1 contaminated
+[finemath_relevant_20] part 7/20: 8,871 unique documents, 1 contaminated
+[finemath_relevant_20] part 8/20: 8,723 unique documents, 2 contaminated
+[finemath_relevant_20] part 9/20: 8,829 unique documents, 0 contaminated
+[finemath_relevant_20] part 10/20: 8,938 unique documents, 0 contaminated
+[finemath_relevant_20] part 11/20: 8,890 unique documents, 0 contaminated
+[finemath_relevant_20] part 12/20: 8,825 unique documents, 1 contaminated
+[finemath_relevant_20] part 13/20: 8,685 unique documents, 0 contaminated
+[finemath_relevant_20] part 14/20: 8,971 unique documents, 1 contaminated
+[finemath_relevant_20] part 15/20: 8,810 unique documents, 1 contaminated
+[finemath_relevant_20] part 16/20: 8,873 unique documents, 0 contaminated
+[finemath_relevant_20] part 17/20: 8,752 unique documents, 1 contaminated
+[finemath_relevant_20] part 18/20: 8,905 unique documents, 1 contaminated
+[finemath_relevant_20] part 19/20: 8,602 unique documents, 2 contaminated
+[finemath_relevant_20] part 20/20: 8,764 unique documents, 0 contaminated
+[finemath_relevant_20] built: {'raw': 2093600, 'empty': 0, 'filtered': 1917158, 'duplicates': 0, 'contaminated': 11, 'train': 175521, 'val': 910} -> /scratch/pande/cs433_llm/nanochat_data/data/finemath_relevant_20 (fingerprint c836de518500)
+
+Summary:
+  pretrain finemath_relevant_20: train 175,521 | val 910 | duplicates 0 | contaminated 11 | fingerprint c836de518500

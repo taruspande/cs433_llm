@@ -1,0 +1,16 @@
+=== sft source 'tinygsm_100k': {'registry': 'tinygsm', 'max_docs': 100000}
+[tinygsm_100k] part 1/1: 679,633 unique documents, 1 contaminated
+[tinygsm_100k] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 1, 'train': 100000, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/tinygsm_100k (fingerprint 1e588306dbfc)
+=== sft source 'metamathqa_100k': {'registry': 'metamathqa', 'max_docs': 100000}
+Downloading https://huggingface.co/api/datasets/meta-math/MetaMathQA/parquet/default/train/0.parquet ...
+[metamathqa_100k] part 1/1: 233,709 unique documents, 0 contaminated
+[metamathqa_100k] built: {'raw': 240000, 'empty': 0, 'filtered': 0, 'duplicates': 6291, 'contaminated': 0, 'train': 100000, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/metamathqa_100k (fingerprint ce4347d319f2)
+=== sft source 'magicoder': {'registry': 'magicoder'}
+Downloading https://huggingface.co/api/datasets/ise-uiuc/Magicoder-OSS-Instruct-75K/parquet/default/train/0.parquet ...
+[magicoder] part 1/1: 38,284 unique documents, 0 contaminated
+[magicoder] built: {'raw': 38284, 'empty': 0, 'filtered': 0, 'duplicates': 0, 'contaminated': 0, 'train': 37784, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/magicoder (fingerprint bd343186f6f0)
+
+Summary:
+       sft       tinygsm_100k: train 100,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint 1e588306dbfc
+       sft    metamathqa_100k: train 100,000 | val 500 | duplicates 6,291 | contaminated 0 | fingerprint ce4347d319f2
+       sft          magicoder: train 37,784 | val 500 | duplicates 0 | contaminated 0 | fingerprint bd343186f6f0

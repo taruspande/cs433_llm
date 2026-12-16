@@ -1,0 +1,10 @@
+=== sft source 'tinygsm_300k': {'registry': 'tinygsm', 'max_docs': 300000}
+[tinygsm_300k] part 1/1: 679,633 unique documents, 1 contaminated
+[tinygsm_300k] built: {'raw': 696830, 'empty': 0, 'filtered': 0, 'duplicates': 17197, 'contaminated': 1, 'train': 300000, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/tinygsm_300k (fingerprint d9fe02320b57)
+=== sft source 'metamathqa_full': {'registry': 'metamathqa'}
+[metamathqa_full] part 1/1: 233,709 unique documents, 0 contaminated
+[metamathqa_full] built: {'raw': 240000, 'empty': 0, 'filtered': 0, 'duplicates': 6291, 'contaminated': 0, 'train': 233209, 'val': 500} -> /scratch/pande/cs433_llm/nanochat_data/data/sft/metamathqa_full (fingerprint 1fdb072cdec5)
+
+Summary:
+       sft       tinygsm_300k: train 300,000 | val 500 | duplicates 17,197 | contaminated 1 | fingerprint d9fe02320b57
+       sft    metamathqa_full: train 233,209 | val 500 | duplicates 6,291 | contaminated 0 | fingerprint 1fdb072cdec5
